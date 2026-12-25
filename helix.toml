@@ -1,0 +1,40 @@
+# theme ="base16_transparent"
+# theme ="vt-orange"
+
+# text
+"ui.text" = "light-gray"
+"comment" = "gray"
+"punctuation" = "gray"
+"operator" = "light-cyan"
+
+# orange
+"keyword" = "light-red"
+"function" = "light-cyan"
+"type" = "yellow"
+"constant" = "yellow"
+
+# green
+"string" = "green"
+
+"variable" = "light-gray"
+
+# interface
+"ui.linenr" = "gray"
+"ui.linenr.selected" = "light-red"
+"ui.selection" = { bg = "light-green" }
+"ui.cursor" = { fg = "black", bg = "light-gray" }
+"ui.cursor.primary" = { fg = "black", bg = "light-red" }
+"ui.cursor.match" = { fg = "light-red", modifiers = ["underlined"] }
+"ui.statusline" = { fg = "white", bg = "light-green" }
+"ui.statusline.inactive" = { fg = "gray", bg = "light-green" }
+"ui.popup" = { fg = "light-gray", bg = "light-green" }
+"ui.menu" = { fg = "light-gray", bg = "light-green" }
+"ui.menu.selected" = { fg = "black", bg = "light-red" }
+"ui.help" = { fg = "light-gray", bg = "light-green" }
+"ui.virtual" = "gray"
+
+# messages
+"error" = "red"
+"warning" = "yellow"
+"info" = "green"
+"hint" = "gray"
