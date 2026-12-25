@@ -1,4 +1,4 @@
-!(assets/hello.jpg)
+![image](assets/hello.jpg)
 
 This repo contains files that I need on a new FreeBSD installation to use it properly.
 Normally I'd save this all in nix, but I can't be bothered to figure out how to use nix on FreeBSD right now.
