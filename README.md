@@ -26,11 +26,11 @@ Layouts live in `/usr/share/vt/keymaps`
 
 
 ## Font
-will put here later
-scripts will come with it.
+will put here later.
+the scripts will come with it.
 
 ## Starship
-The config includes a battery guage that is updater whenevr a life% is changer or whenever charging status changes.
+The config includes a battery guage that is updated whenevd a life% is changed or whenever charging status changes.
 The logic for this is in zshrc though. Without it it'll only update whenevr zsh is redrawn.
 Zsh config requires socat to work btw. Install it.
 The satrshit config goes into `/usr/local/etc/starship.toml`
@@ -40,10 +40,10 @@ And the zshrc lives in `/usr/local/etc/zshrc`
 For some reason it doesnt have auniversal theme path,
 so you'll have to put it into all users' `~/.config/helix/config.toml`
 This theme may need some work. I kinda just thew all colors together and went with it.
-I didn't wanna add it to the automatic installer.
+I didn't wanna add it to the automatic installer because it doesn't have a universal config.
 
 ## Tmux
-The config rebinds prefix to Ctrl+Y and binds Ctry+T to creating a new window.
+The config rebinds prefix to Ctrl+Y and binds Ctrl+T to creating a new window.
 To switch between windows use Ctrl+A/B
 Its a very basic config. The weird color thing there is there to pick up the VT colors and make the status bar pretty.
 The config lives in `/usr/local/etc/tmux.conf`
